@@ -1,6 +1,6 @@
 let users = [
-    { id: "1", name: "Rohit", email: "rohit@example.com", phone: "1234567890" },
-    { id: "2", name: "Jane Doe", email: "jane@test.com", phone: "9876543210" }
+    { id: "1", name: "Rohit", email: "rohit@gmail.com", phone: "1234567890" },
+    { id: "2", name: "Jaidew", email: "jaidew@gamil.com", phone: "9876543210" }
 ];
 
 module.exports = {
